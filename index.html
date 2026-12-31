@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🎧 Ultimate Music Player</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- LEFT PANEL: همه آهنگ‌ها -->
+  <div class="panel glass">
+    <h3>🎵 همه آهنگ‌ها</h3>
+    <ul id="songList"></ul>
+
+    <div class="add-song">
+      <label>آهنگ:</label>
+      <input type="file" id="fileInput" accept="audio/*" multiple>
+      <label>کاور:</label>
+      <input type="file" id="coverInput" accept="image/*">
+      <input type="text" id="songTitleInput" placeholder="نام آهنگ">
+      <input type="text" id="songArtistInput" placeholder="نام خواننده">
+      <button id="addFileSong">➕ افزودن آهنگ</button>
+    </div>
+  </div>
+
+  <!-- CENTER PANEL: پلیر -->
+  <div class="player glass">
+    <img id="cover" src="default-cover.jpg" alt="کاور آهنگ">
+    <h2 id="title">---</h2>
+    <p id="artist">---</p>
+
+    <audio id="audio" controls></audio>
+
+    <div class="controls">
+      <button id="prev">⏮</button>
+      <button id="play">▶</button>
+      <button id="next">⏭</button>
+      <button id="shuffle">🔀</button>
+      <button id="repeat">🔁</button>
+      <button id="like">❤️</button>
+    </div>
+  </div>
+
+  <!-- RIGHT PANEL: پلی‌لیست‌ها -->
+  <div class="panel glass">
+    <h3>📂 پلی‌لیست‌ها</h3>
+    <div class="add-playlist">
+      <input id="playlistName" placeholder="نام پلی‌لیست">
+      <label>کاور پلی‌لیست:</label>
+      <input type="file" id="playlistCoverInput" accept="image/*">
+      <button id="addPlaylist">➕</button>
+    </div>
+    <div id="playlists"></div>
+  </div>
+
+</div>
+
+<!-- MODAL برای انتخاب پلی‌لیست -->
+<div id="playlistModal" class="modal">
+  <div class="modal-box glass">
+    <h4>افزودن آهنگ به پلی‌لیست</h4>
+    <div id="playlistChoices"></div>
+    <button onclick="closeModal()">بستن</button>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
