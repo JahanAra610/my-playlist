@@ -1,7 +1,7 @@
 # My Custom Playlist 🎧
 
 ![My Custom Playlist Preview](1000249446.jpg)
-(1000249447.jpg)
+![My Custom Playlist Preview](1000249447.jpg)
 
 A personalized music playlist manager where users can upload songs, customize their details, and organize them into playlists designed around their own taste.
 
